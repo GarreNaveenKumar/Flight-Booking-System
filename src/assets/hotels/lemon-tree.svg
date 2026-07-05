@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="sky3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff9c4"/>
+      <stop offset="100%" style="stop-color:#fff176"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#sky3)"/>
+
+  <!-- Sun -->
+  <circle cx="340" cy="45" r="30" fill="#ffd600" opacity="0.7"/>
+  <line x1="340" y1="5"   x2="340" y2="0"   stroke="#ffd600" stroke-width="3"/>
+  <line x1="370" y1="15"  x2="375" y2="10"  stroke="#ffd600" stroke-width="3"/>
+  <line x1="380" y1="45"  x2="385" y2="45"  stroke="#ffd600" stroke-width="3"/>
+  <line x1="370" y1="75"  x2="375" y2="80"  stroke="#ffd600" stroke-width="3"/>
+
+  <!-- Ground -->
+  <rect x="0" y="185" width="400" height="65" fill="#558b2f"/>
+  <rect x="0" y="183" width="400" height="5"  fill="#33691e"/>
+
+  <!-- Building -->
+  <rect x="100" y="70" width="200" height="120" fill="#ffffff"/>
+  <rect x="100" y="70" width="200" height="120" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+
+  <!-- Lemon yellow accent strips -->
+  <rect x="100" y="70"  width="200" height="12" fill="#fdd835"/>
+  <rect x="100" y="110" width="200" height="8"  fill="#fdd835"/>
+  <rect x="100" y="150" width="200" height="8"  fill="#fdd835"/>
+
+  <!-- Windows -->
+  <rect x="115" y="88"  width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="145" y="88"  width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="175" y="88"  width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="205" y="88"  width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="235" y="88"  width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="265" y="88"  width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="115" y="126" width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="145" y="126" width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="175" y="126" width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="205" y="126" width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="235" y="126" width="20" height="16" rx="2" fill="#81d4fa"/>
+  <rect x="265" y="126" width="20" height="16" rx="2" fill="#81d4fa"/>
+
+  <!-- Entrance -->
+  <rect x="170" y="155" width="60" height="40" rx="3" fill="#fdd835"/>
+  <rect x="178" y="155" width="20" height="40" fill="#f9a825"/>
+  <rect x="202" y="155" width="20" height="40" fill="#f9a825"/>
+
+  <!-- Lemon tree logo on building -->
+  <circle cx="200" cy="50" r="14" fill="#fdd835" stroke="#f9a825" stroke-width="2"/>
+  <ellipse cx="200" cy="50" rx="8" ry="11" fill="#8bc34a"/>
+  <rect x="199" y="42" width="2" height="5" fill="#5d4037"/>
+
+  <!-- Trees -->
+  <rect x="50"  y="155" width="7" height="35" fill="#5d4037"/>
+  <ellipse cx="53" cy="148" rx="22" ry="26" fill="#66bb6a"/>
+  <ellipse cx="45" cy="155" rx="14" ry="18" fill="#81c784"/>
+  <rect x="330" y="155" width="7" height="35" fill="#5d4037"/>
+  <ellipse cx="333" cy="148" rx="22" ry="26" fill="#66bb6a"/>
+  <ellipse cx="341" cy="155" rx="14" ry="18" fill="#81c784"/>
+
+  <!-- Path -->
+  <rect x="180" y="195" width="40" height="15" fill="#bcaaa4"/>
+
+  <!-- Name -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(0,0,0,0.6)"/>
+  <text x="200" y="224" font-family="Arial" font-size="15"
+    font-weight="bold" fill="#fdd835" text-anchor="middle"
+    letter-spacing="2">LEMON TREE HOTEL</text>
+  <text x="200" y="242" font-family="Arial" font-size="10"
+    fill="#fff9c4" text-anchor="middle" letter-spacing="2">BEGUMPET, HYDERABAD</text>
+</svg>

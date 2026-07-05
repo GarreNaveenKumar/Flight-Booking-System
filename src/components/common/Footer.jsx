@@ -22,6 +22,7 @@ const FOOTER_LINKS = [
       { label: "Holiday Packages", to: "/packages" },
       { label: "Visa Assistance",  to: "/visa"     },
       { label: "Travel Insurance", to: "/insurance"},
+       { label: "Home", to: "/home"},
     ],
   },
   {

@@ -2,6 +2,9 @@
 import { useState } from "react";
 import SearchBar from "./SearchBar";
 
+// Static local background image — place this file in src/assets/images/
+import heroBg from "../../assets/images/hero-travel-bg.svg";
+
 export default function Hero() {
   const [activeTab, setActiveTab] = useState("flights");
 
@@ -12,7 +15,7 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600')`,
+          backgroundImage: `url(${heroBg})`,
         }}
       />
 

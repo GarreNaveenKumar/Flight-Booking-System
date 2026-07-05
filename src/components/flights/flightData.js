@@ -1,10 +1,15 @@
 // src/components/flights/flightData.js
+import indigoLogo   from "../../assets/airlines/indigo.svg";
+import airIndiaLogo from "../../assets/airlines/airindia.svg";
+import spicejetLogo from "../../assets/airlines/spicejet.svg";
+import vistaraLogo  from "../../assets/airlines/vistara.svg";
+import gofirstLogo  from "../../assets/airlines/gofirst.svg";
 
 export const flightData = [
   {
     id: 1,
     airline: "IndiGo",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/IndiGo_Airlines_logo.svg/200px-IndiGo_Airlines_logo.svg.png",
+    logo: indigoLogo,
     flightNumber: "6E-204",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",
@@ -18,7 +23,7 @@ export const flightData = [
   {
     id: 2,
     airline: "Air India",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Air_India_Logo.svg/200px-Air_India_Logo.svg.png",
+    logo: airIndiaLogo,
     flightNumber: "AI-544",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",
@@ -32,7 +37,7 @@ export const flightData = [
   {
     id: 3,
     airline: "SpiceJet",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/SpiceJet_logo.svg/200px-SpiceJet_logo.svg.png",
+    logo: spicejetLogo,
     flightNumber: "SG-115",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",
@@ -46,7 +51,7 @@ export const flightData = [
   {
     id: 4,
     airline: "Vistara",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Vistara-Logo.svg/200px-Vistara-Logo.svg.png",
+    logo: vistaraLogo,
     flightNumber: "UK-837",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",
@@ -60,7 +65,7 @@ export const flightData = [
   {
     id: 5,
     airline: "GoFirst",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Go_First_logo.svg/200px-Go_First_logo.svg.png",
+    logo: gofirstLogo,
     flightNumber: "G8-329",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",
@@ -74,7 +79,7 @@ export const flightData = [
   {
     id: 6,
     airline: "IndiGo",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/IndiGo_Airlines_logo.svg/200px-IndiGo_Airlines_logo.svg.png",
+    logo: indigoLogo,
     flightNumber: "6E-512",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",
@@ -88,7 +93,7 @@ export const flightData = [
   {
     id: 7,
     airline: "Air India",
-    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Air_India_Logo.svg/200px-Air_India_Logo.svg.png",
+    logo: airIndiaLogo,
     flightNumber: "AI-802",
     from: "HYD", fromCity: "Hyderabad",
     to: "DEL", toCity: "Delhi",

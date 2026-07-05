@@ -6,6 +6,7 @@ import TripSummaryCard  from "../components/confirmation/TripSummaryCard";
 import PassengerSummary from "../components/confirmation/PassengerSummary";
 import WhatsNextCard    from "../components/confirmation/WhatsNextCard";
 import ActionButtons    from "../components/confirmation/ActionButtons";
+import HomeButton from "../components/common/HomeButton";
 
 // Generate random booking ID
 const generateBookingId = () => {

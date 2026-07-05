@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="sky5" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f5e9"/>
+      <stop offset="100%" style="stop-color:#c8e6c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#sky5)"/>
+
+  <!-- Clouds -->
+  <ellipse cx="80"  cy="40" rx="40" ry="20" fill="white" opacity="0.8"/>
+  <ellipse cx="110" cy="35" rx="30" ry="16" fill="white" opacity="0.8"/>
+  <ellipse cx="320" cy="50" rx="35" ry="18" fill="white" opacity="0.8"/>
+  <ellipse cx="350" cy="44" rx="28" ry="14" fill="white" opacity="0.8"/>
+
+  <!-- Ground -->
+  <rect x="0" y="188" width="400" height="62" fill="#388e3c"/>
+  <rect x="0" y="186" width="400" height="5"  fill="#2e7d32"/>
+
+  <!-- Road -->
+  <rect x="0" y="210" width="400" height="40" fill="#424242"/>
+  <rect x="150" y="228" width="100" height="4" fill="white" opacity="0.4"/>
+
+  <!-- Main building ibis red/white -->
+  <rect x="120" y="65" width="160" height="130" fill="white"/>
+  <rect x="120" y="65" width="160" height="20"  fill="#e53935"/>
+  <rect x="118" y="63" width="164" height="134" fill="none" stroke="#e53935" stroke-width="2"/>
+
+  <!-- Windows 3 floors -->
+  <rect x="132" y="92"  width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="164" y="92"  width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="196" y="92"  width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="228" y="92"  width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="260" y="92"  width="12" height="20" rx="2" fill="#81d4fa"/>
+
+  <rect x="132" y="122" width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="164" y="122" width="24" height="20" rx="2" fill="#ffcc02"/>
+  <rect x="196" y="122" width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="228" y="122" width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="260" y="122" width="12" height="20" rx="2" fill="#81d4fa"/>
+
+  <rect x="132" y="152" width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="164" y="152" width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="196" y="152" width="24" height="20" rx="2" fill="#ffcc02"/>
+  <rect x="228" y="152" width="24" height="20" rx="2" fill="#81d4fa"/>
+  <rect x="260" y="152" width="12" height="20" rx="2" fill="#81d4fa"/>
+
+  <!-- ibis text on red band -->
+  <text x="200" y="80" font-family="Arial" font-size="14"
+    font-weight="bold" fill="white" text-anchor="middle"
+    letter-spacing="3">ibis styles</text>
+
+  <!-- Entrance -->
+  <rect x="174" y="172" width="52" height="23" rx="2" fill="#e53935"/>
+  <rect x="182" y="172" width="16" height="23" fill="#c62828"/>
+  <rect x="202" y="172" width="16" height="23" fill="#c62828"/>
+
+  <!-- Trees -->
+  <rect x="65"  y="162" width="6" height="30" fill="#5d4037"/>
+  <ellipse cx="68" cy="154" rx="18" ry="22" fill="#43a047"/>
+  <rect x="328" y="162" width="6" height="30" fill="#5d4037"/>
+  <ellipse cx="331" cy="154" rx="18" ry="22" fill="#43a047"/>
+
+  <!-- Name banner -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(229,57,53,0.9)"/>
+  <text x="200" y="224" font-family="Arial" font-size="16"
+    font-weight="bold" fill="white" text-anchor="middle"
+    letter-spacing="3">IBIS STYLES</text>
+  <text x="200" y="242" font-family="Arial" font-size="10"
+    fill="#ffccbc" text-anchor="middle" letter-spacing="2">MADHAPUR, HYDERABAD</text>
+</svg>

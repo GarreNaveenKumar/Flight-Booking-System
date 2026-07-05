@@ -1,6 +1,7 @@
 // src/components/common/Navbar.jsx
 import { Link } from "react-router-dom";
 import { FaPlaneDeparture } from "react-icons/fa";
+import HomeButton from "./HomeButton";
 
 
 export default function Navbar() {
@@ -11,6 +12,7 @@ export default function Navbar() {
           <FaPlaneDeparture /> TravelEase
         </Link>
         <div className="flex gap-6 text-gray-600 font-medium">
+             <Link to="/home" className="hover:text-primary">Home</Link>
           <Link to="/flights" className="hover:text-primary">Flights</Link>
           <Link to="/hotels" className="hover:text-primary">Hotels</Link>
          <Link to="/signin" className="bg-sky-500 hover:bg-sky-600 text-white

@@ -7,6 +7,7 @@ import PassengerForm  from "../components/booking/PassengerForm";
 import ContactForm    from "../components/booking/ContactForm";
 import PaymentForm    from "../components/booking/PaymentForm";
 import BookingSummary from "../components/booking/BookingSummary";
+import HomeButton from "../components/common/HomeButton";
 
 const STEPS = ["passenger", "contact", "payment"];
 

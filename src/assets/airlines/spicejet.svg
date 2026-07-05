@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
+  <rect width="200" height="80" rx="12" fill="#e03400"/>
+  <polygon points="15,20 40,40 15,60" fill="#ff6a00"/>
+  <polygon points="30,25 50,40 30,55" fill="#ff8c00"/>
+  <text x="120" y="35" font-family="Arial" font-size="22"
+    font-weight="900" fill="white" text-anchor="middle"
+    letter-spacing="1">SpiceJet</text>
+  <text x="120" y="56" font-family="Arial" font-size="10"
+    fill="#ffccaa" text-anchor="middle" letter-spacing="2">RED HOT FARES</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="sky8" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f5e9"/>
+      <stop offset="100%" style="stop-color:#f1f8e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#sky8)"/>
+
+  <!-- Sun -->
+  <circle cx="60" cy="50" r="25" fill="#ffee58" opacity="0.8"/>
+
+  <!-- Clouds -->
+  <ellipse cx="200" cy="30" rx="50" ry="20" fill="white" opacity="0.9"/>
+  <ellipse cx="240" cy="25" rx="36" ry="14" fill="white" opacity="0.9"/>
+
+  <!-- Ground -->
+  <rect x="0" y="186" width="400" height="64" fill="#33691e"/>
+  <rect x="0" y="184" width="400" height="5"  fill="#255c17"/>
+
+  <!-- Building — Treebo teal/green -->
+  <rect x="110" y="75" width="180" height="115" fill="#e8f5e9"/>
+  <rect x="108" y="73" width="184" height="119" fill="none" stroke="#00897b" stroke-width="2"/>
+
+  <!-- Teal top strip -->
+  <rect x="110" y="75"  width="180" height="16" fill="#00897b"/>
+  <rect x="110" y="175" width="180" height="6"  fill="#00897b"/>
+
+  <!-- Green side strips -->
+  <rect x="110" y="75"  width="8"   height="106" fill="#00897b" opacity="0.5"/>
+  <rect x="282" y="75"  width="8"   height="106" fill="#00897b" opacity="0.5"/>
+
+  <!-- Treebo text on top -->
+  <text x="200" y="88" font-family="Arial" font-size="12"
+    font-weight="bold" fill="white" text-anchor="middle"
+    letter-spacing="2">treebo trend</text>
+
+  <!-- Windows -->
+  <rect x="126" y="100" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="156" y="100" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="186" y="100" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="216" y="100" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="246" y="100" width="22" height="16" rx="2" fill="#80cbc4"/>
+
+  <rect x="126" y="128" width="22" height="16" rx="2" fill="#a5d6a7"/>
+  <rect x="156" y="128" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="186" y="128" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="216" y="128" width="22" height="16" rx="2" fill="#a5d6a7"/>
+  <rect x="246" y="128" width="22" height="16" rx="2" fill="#80cbc4"/>
+
+  <rect x="126" y="154" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="156" y="154" width="22" height="16" rx="2" fill="#a5d6a7"/>
+  <rect x="216" y="154" width="22" height="16" rx="2" fill="#80cbc4"/>
+  <rect x="246" y="154" width="22" height="16" rx="2" fill="#a5d6a7"/>
+
+  <!-- Treebo leaf logo on building -->
+  <ellipse cx="200" cy="55" rx="12" ry="16" fill="#00897b" opacity="0.3"/>
+  <ellipse cx="196" cy="52" rx="8"  ry="12" fill="#00897b" opacity="0.5"/>
+  <rect    cx="200" cy="60" width="2" height="8" x="199" y="58" fill="#5d4037"/>
+
+  <!-- Entrance -->
+  <rect x="178" y="175" width="44" height="16" rx="2" fill="#00897b"/>
+  <rect x="186" y="175" width="14" height="16" fill="#00695c"/>
+  <rect x="200" y="175" width="14" height="16" fill="#00695c"/>
+  <rect x="175" y="173" width="50" height="5"  fill="#00acc1"/>
+
+  <!-- Trees (brand relevant!) -->
+  <rect x="48"  y="155" width="7"  height="35" fill="#5d4037"/>
+  <polygon points="51,115 30,155 72,155" fill="#2e7d32"/>
+  <polygon points="51,130 34,158 68,158" fill="#388e3c"/>
+  <rect x="344" y="155" width="7"  height="35" fill="#5d4037"/>
+  <polygon points="347,115 326,155 368,155" fill="#2e7d32"/>
+  <polygon points="347,130 330,158 364,158" fill="#388e3c"/>
+
+  <!-- Name banner -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(0,137,123,0.9)"/>
+  <text x="200" y="224" font-family="Arial" font-size="15"
+    font-weight="bold" fill="white" text-anchor="middle"
+    letter-spacing="2">TREEBO TREND</text>
+  <text x="200" y="242" font-family="Arial" font-size="10"
+    fill="#b2dfdb" text-anchor="middle" letter-spacing="2">AMEERPET, HYDERABAD</text>
+</svg>

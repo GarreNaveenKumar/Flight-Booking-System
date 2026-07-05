@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="sky2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a237e"/>
+      <stop offset="60%" style="stop-color:#283593"/>
+      <stop offset="100%" style="stop-color:#3949ab"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#90caf9;stop-opacity:0.9"/>
+      <stop offset="100%" style="stop-color:#42a5f5;stop-opacity:0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#sky2)"/>
+
+  <!-- Stars -->
+  <circle cx="30"  cy="20" r="1.5" fill="white" opacity="0.8"/>
+  <circle cx="80"  cy="35" r="1"   fill="white" opacity="0.6"/>
+  <circle cx="350" cy="15" r="1.5" fill="white" opacity="0.8"/>
+  <circle cx="310" cy="40" r="1"   fill="white" opacity="0.6"/>
+  <circle cx="150" cy="25" r="1"   fill="white" opacity="0.5"/>
+
+  <!-- Ground -->
+  <rect x="0" y="195" width="400" height="55" fill="#1b2631"/>
+  <rect x="0" y="193" width="400" height="5"  fill="#0d1b2a"/>
+
+  <!-- Main tower -->
+  <rect x="130" y="30" width="140" height="170" fill="#2c3e6b"/>
+
+  <!-- Glass facade panels -->
+  <rect x="135" y="35"  width="130" height="160" fill="url(#glass)" opacity="0.3"/>
+
+  <!-- Horizontal floor lines -->
+  <line x1="130" y1="55"  x2="270" y2="55"  stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="75"  x2="270" y2="75"  stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="95"  x2="270" y2="95"  stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="115" x2="270" y2="115" stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="135" x2="270" y2="135" stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="155" x2="270" y2="155" stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+  <line x1="130" y1="175" x2="270" y2="175" stroke="#5c7aad" stroke-width="1" opacity="0.7"/>
+
+  <!-- Windows grid -->
+  <rect x="140" y="40"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="160" y="40"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="180" y="40"  width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="200" y="40"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="220" y="40"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="240" y="40"  width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+
+  <rect x="140" y="60"  width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="160" y="60"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="180" y="60"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="200" y="60"  width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="220" y="60"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="240" y="60"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+
+  <rect x="140" y="80"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="160" y="80"  width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="180" y="80"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="200" y="80"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="220" y="80"  width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="240" y="80"  width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+
+  <rect x="140" y="100" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="160" y="100" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="180" y="100" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="200" y="100" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="220" y="100" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="240" y="100" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+
+  <rect x="140" y="120" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="160" y="120" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="180" y="120" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="200" y="120" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="220" y="120" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="240" y="120" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+
+  <rect x="140" y="140" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="160" y="140" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="180" y="140" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="200" y="140" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+  <rect x="220" y="140" width="14" height="10" rx="1" fill="#ffeb3b" opacity="0.9"/>
+  <rect x="240" y="140" width="14" height="10" rx="1" fill="#90caf9" opacity="0.8"/>
+
+  <!-- Side wings -->
+  <rect x="60"  y="100" width="75" height="100" fill="#253660"/>
+  <rect x="265" y="100" width="75" height="100" fill="#253660"/>
+
+  <!-- Wing windows -->
+  <rect x="70"  y="110" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="88"  y="110" width="10" height="8" rx="1" fill="#ffeb3b" opacity="0.8"/>
+  <rect x="106" y="110" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="70"  y="128" width="10" height="8" rx="1" fill="#ffeb3b" opacity="0.8"/>
+  <rect x="88"  y="128" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="106" y="128" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="70"  y="146" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="88"  y="146" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="106" y="146" width="10" height="8" rx="1" fill="#ffeb3b" opacity="0.8"/>
+
+  <rect x="275" y="110" width="10" height="8" rx="1" fill="#ffeb3b" opacity="0.8"/>
+  <rect x="293" y="110" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="311" y="110" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="275" y="128" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="293" y="128" width="10" height="8" rx="1" fill="#ffeb3b" opacity="0.8"/>
+  <rect x="311" y="128" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="275" y="146" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="293" y="146" width="10" height="8" rx="1" fill="#90caf9" opacity="0.7"/>
+  <rect x="311" y="146" width="10" height="8" rx="1" fill="#ffeb3b" opacity="0.8"/>
+
+  <!-- Entrance canopy -->
+  <rect x="165" y="175" width="70" height="25" fill="#1565c0"/>
+  <rect x="160" y="172" width="80" height="6"  fill="#1976d2"/>
+
+  <!-- Road -->
+  <rect x="0"   y="210" width="400" height="40" fill="#212121"/>
+  <rect x="160" y="225" width="80"  height="4"  fill="#f5f5f5" opacity="0.4"/>
+
+  <!-- Name banner -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(0,0,0,0.65)"/>
+  <text x="200" y="224" font-family="Arial" font-size="16"
+    font-weight="bold" fill="white" text-anchor="middle"
+    letter-spacing="3">NOVOTEL</text>
+  <text x="200" y="242" font-family="Arial" font-size="10"
+    fill="#90caf9" text-anchor="middle" letter-spacing="2">HYDERABAD HITECH CITY</text>
+</svg>

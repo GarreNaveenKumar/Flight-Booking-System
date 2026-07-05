@@ -1,23 +1,32 @@
 // src/components/home/Destinations.jsx
 
+// Static local images — place these files in src/assets/images/
+// (see the images provided alongside this file)
+import bali from "../../assets/images/bali.svg";
+import paris from "../../assets/images/paris.svg";
+import maldives from "../../assets/images/maldives.svg";
+import tokyo from "../../assets/images/tokyo.svg";
+import dubai from "../../assets/images/dubai.svg";
+import newYork from "../../assets/images/new-york.svg";
+
 const destinations = [
   { id: 1, name: "Bali", country: "Indonesia", price: "24,999",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600",
+    image: bali,
     tag: "Trending" },
   { id: 2, name: "Paris", country: "France", price: "54,999",
-    image: "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600",
+    image: paris,
     tag: "Popular" },
   { id: 3, name: "Maldives", country: "South Asia", price: "89,999",
-    image: "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600",
+    image: maldives,
     tag: "Luxury" },
   { id: 4, name: "Tokyo", country: "Japan", price: "62,999",
-    image: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600",
+    image: tokyo,
     tag: "Culture" },
   { id: 5, name: "Dubai", country: "UAE", price: "41,999",
-    image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600",
+    image: dubai,
     tag: "Shopping" },
   { id: 6, name: "New York", country: "USA", price: "71,999",
-    image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600",
+    image: newYork,
     tag: "City" },
 ];
 

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="sky4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#b71c1c"/>
+      <stop offset="50%" style="stop-color:#c62828"/>
+      <stop offset="100%" style="stop-color:#1a237e"/>
+    </linearGradient>
+    <linearGradient id="marble" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fafafa"/>
+      <stop offset="100%" style="stop-color:#eceff1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#sky4)"/>
+
+  <!-- Moon -->
+  <circle cx="50" cy="40" r="20" fill="#fff9c4" opacity="0.8"/>
+  <circle cx="60" cy="33" r="16" fill="#c62828" opacity="0.9"/>
+
+  <!-- Stars -->
+  <circle cx="100" cy="20" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="200" cy="15" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="300" cy="25" r="1"   fill="white" opacity="0.7"/>
+  <circle cx="350" cy="10" r="1.5" fill="white" opacity="0.9"/>
+
+  <!-- Ground -->
+  <rect x="0" y="192" width="400" height="58" fill="#1a1a2e"/>
+
+  <!-- Main tower -->
+  <rect x="110" y="20" width="180" height="178" fill="url(#marble)"/>
+  <rect x="108" y="18" width="184" height="182" fill="none" stroke="#d4af37" stroke-width="2"/>
+
+  <!-- Horizontal gold bands -->
+  <rect x="110" y="50"  width="180" height="3" fill="#d4af37"/>
+  <rect x="110" y="80"  width="180" height="3" fill="#d4af37"/>
+  <rect x="110" y="110" width="180" height="3" fill="#d4af37"/>
+  <rect x="110" y="140" width="180" height="3" fill="#d4af37"/>
+  <rect x="110" y="170" width="180" height="3" fill="#d4af37"/>
+
+  <!-- Windows -->
+  <rect x="122" y="28"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="146" y="28"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="170" y="28"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="194" y="28"  width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="218" y="28"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="242" y="28"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="266" y="28"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+
+  <rect x="122" y="58"  width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="146" y="58"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="170" y="58"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="194" y="58"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="218" y="58"  width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="242" y="58"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="266" y="58"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+
+  <rect x="122" y="88"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="146" y="88"  width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="170" y="88"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="194" y="88"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="218" y="88"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="242" y="88"  width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="266" y="88"  width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+
+  <rect x="122" y="118" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="146" y="118" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="170" y="118" width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="194" y="118" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="218" y="118" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="242" y="118" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="266" y="118" width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+
+  <rect x="122" y="148" width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="146" y="148" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="170" y="148" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="218" y="148" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="242" y="148" width="16" height="18" rx="2" fill="#ffeb3b" stroke="#d4af37" stroke-width="0.5"/>
+  <rect x="266" y="148" width="16" height="18" rx="2" fill="#90caf9" stroke="#d4af37" stroke-width="0.5"/>
+
+  <!-- Entrance -->
+  <rect x="168" y="172" width="64" height="26" rx="2" fill="#8d1c1c"/>
+  <rect x="168" y="170" width="64" height="5"  fill="#d4af37"/>
+  <rect x="176" y="172" width="20" height="26" fill="#a52929"/>
+  <rect x="204" y="172" width="20" height="26" fill="#a52929"/>
+
+  <!-- Side buildings -->
+  <rect x="40"  y="110" width="70" height="90" fill="#b0bec5"/>
+  <rect x="290" y="110" width="70" height="90" fill="#b0bec5"/>
+
+  <!-- Name banner -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(183,28,28,0.85)"/>
+  <text x="200" y="224" font-family="Georgia,serif" font-size="16"
+    font-weight="bold" fill="#d4af37" text-anchor="middle"
+    letter-spacing="3">MARRIOTT</text>
+  <text x="200" y="242" font-family="Arial" font-size="10"
+    fill="white" text-anchor="middle" letter-spacing="2">HYDERABAD  ★ ★ ★ ★ ★</text>
+</svg>

@@ -4,6 +4,7 @@ import FlightFilter from "../components/flights/FlightFilter";
 import FlightList from "../components/flights/FlightList";
 import { flightData } from "../components/flights/flightData";
 
+
 const defaultFilters = {
   maxPrice: 10000,
   stops: [],
