@@ -102,19 +102,7 @@ const SOCIAL_LINKS = [
     href: "https://youtube.com",
     color: "hover:bg-red-600",
   },
-  {
-    label: "LinkedIn",
-    icon: (
-      <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-        <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0
-          00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0
-          016-6zM2 9h4v12H2z"/>
-        <circle cx="4" cy="4" r="2"/>
-      </svg>
-    ),
-    href: "https://linkedin.com",
-    color: "hover:bg-blue-700",
-  },
+  
 ];
 
 const PAYMENT_ICONS = [
@@ -236,7 +224,7 @@ export default function Footer() {
           <div className="md:col-span-2">
 
             {/* Logo */}
-            <Link to="/"
+            <Link to="/home"
               className="flex items-center gap-2 text-white
                 font-extrabold text-2xl mb-4">
               <span className="text-3xl">✈</span>

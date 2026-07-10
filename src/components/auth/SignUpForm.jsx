@@ -87,7 +87,7 @@ export default function SignUpForm({ onSwitch }) {
     await new Promise((r) => setTimeout(r, 1500));
     console.log("Sign up data:", data);
     setIsLoading(false);
-    navigate("/");
+    navigate("/home");
   };
 
   return (
@@ -139,11 +139,11 @@ export default function SignUpForm({ onSwitch }) {
                 required: "Required",
                 minLength: { value: 2, message: "Min 2 chars" },
                 pattern: {
-                  value:   /^[A-Za-z]+$/,
-                  message: "Letters only",
+                  value:   /^[A-Za-z\s]+$/,
+                  
                 },
               })}
-              placeholder="John"
+              placeholder="enter your first name"
               className={inputClass}
             />
             {errors.firstName && (
@@ -159,7 +159,7 @@ export default function SignUpForm({ onSwitch }) {
                 required: "Required",
                 minLength: { value: 2, message: "Min 2 chars" },
               })}
-              placeholder="Doe"
+              placeholder="enter your last name"
               className={inputClass}
             />
             {errors.lastName && (
@@ -186,7 +186,7 @@ export default function SignUpForm({ onSwitch }) {
                   message: "Enter a valid email",
                 },
               })}
-              placeholder="john@example.com"
+              placeholder="enter your mail"
               className={`${inputClass} pl-11`}
             />
           </div>

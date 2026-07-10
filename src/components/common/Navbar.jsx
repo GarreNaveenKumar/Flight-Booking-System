@@ -8,7 +8,7 @@ export default function Navbar() {
   return (
     <nav className="bg-white shadow-md sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
-        <Link to="/" className="flex items-center gap-2 text-primary font-bold text-xl">
+        <Link to="/home" className="flex items-center gap-2 text-primary font-bold text-xl">
           <FaPlaneDeparture /> TravelEase
         </Link>
         <div className="flex gap-6 text-gray-600 font-medium">

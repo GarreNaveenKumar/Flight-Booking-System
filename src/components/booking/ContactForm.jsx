@@ -43,7 +43,7 @@ export default function ContactForm({ register, errors }) {
                 message: "Enter a valid email",
               },
             })}
-            placeholder="john@example.com"
+            placeholder="Enter Your Email...."
             className={inputClass}
           />
           {errors.email && (
@@ -71,7 +71,7 @@ export default function ContactForm({ register, errors }) {
                   message: "Enter valid 10-digit number",
                 },
               })}
-              placeholder="9876543210"
+              placeholder="Enter Your Phone Number..."
               className={`${inputClass} flex-1`}
             />
           </div>

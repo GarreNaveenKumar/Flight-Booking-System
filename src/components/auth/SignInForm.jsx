@@ -34,7 +34,7 @@ export default function SignInForm({ onSwitch }) {
     await new Promise((r) => setTimeout(r, 1500));
     console.log("Sign in data:", data);
     setIsLoading(false);
-    navigate("/");
+    navigate("/home");
   };
 
   if (showForgot) {
@@ -78,7 +78,7 @@ export default function SignInForm({ onSwitch }) {
                   message: "Enter a valid email",
                 },
               })}
-              placeholder="john@example.com"
+              placeholder="Enter your email"
               className={`${inputClass} pl-11`}
             />
           </div>

@@ -75,11 +75,12 @@ export default function PassengerForm({ register, errors }) {
               required: "First name is required",
               minLength: { value: 2, message: "Min 2 characters" },
               pattern: {
-                value: /^[A-Za-z]+$/,
-                message: "Only letters allowed",
+                value: /^[A-Za-z\s]+$/,
+                 message: "Letters only",
+                
               },
             })}
-            placeholder="John"
+            placeholder="Enter First Name..."
             className={inputClass}
           />
           {errors.firstName && (
@@ -95,7 +96,7 @@ export default function PassengerForm({ register, errors }) {
               required: "Last name is required",
               minLength: { value: 2, message: "Min 2 characters" },
             })}
-            placeholder="Doe"
+            placeholder="Enter Last Name..."
             className={inputClass}
           />
           {errors.lastName && (
@@ -164,7 +165,7 @@ export default function PassengerForm({ register, errors }) {
           </label>
           <input
             {...register("passport")}
-            placeholder="A1234567"
+            placeholder=""
             className={inputClass}
           />
         </div>
